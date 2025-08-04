@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Nila Kantheshwor Secondary School</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-ENjdO4Dr2bkBIFxQpeoA6DQD5l5/2Q2F1i0z4lFqkQpztNJq0z8+6Yk5t5p6MB5y" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="School Logo" class="logo-img">
+                <span class="logo-text">Shree Nila Kantheshwor</span>
+            </div>
+            <div class="header-translate">
+                <div id="google_translate_element"></div>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#team" class="nav-link">Our Team</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact Us</a>
+                </li>
+                <li class="nav-item d-flex align-items-center ms-2">
+                    <div id="google_translate_element"></div>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h1 class="hero-title">Welcome to Shree Nila Kantheshwor Secondary School</h1>
+                    <p class="hero-subtitle">Empowering minds, Building futures, Creating leaders</p>
+                    <button class="cta-button">Enroll Now</button>
+                </div>
+                <div class="slide-image">
+                    <img src="images/1.jpg" alt="School Building" class="hero-img">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="hero-title">Excellence in Education</h1>
+                    <p class="hero-subtitle">Providing quality education with modern facilities and dedicated teachers</p>
+                    <button class="cta-button">Learn More</button>
+                </div>
+                <div class="slide-image">
+                    <img src="images/2.jpg" alt="School Activities" class="hero-img">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="hero-title">Holistic Development</h1>
+                    <p class="hero-subtitle">Nurturing academic excellence, character, and leadership skills</p>
+                    <button class="cta-button">Our Programs</button>
+                </div>
+                <div class="slide-image">
+                    <img src="images/3.jpg" alt="Student Development" class="hero-img">
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1 class="hero-title">Join Our Community</h1>
+                    <p class="hero-subtitle">Be part of a vibrant learning environment that shapes future leaders</p>
+                    <button class="cta-button">Apply Today</button>
+                </div>
+                <div class="slide-image">
+                    <img src="images/4.jpg" alt="School Community" class="hero-img">
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+            </div>
+            <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Excellence in Education Since 1995</h3>
+                    <p>Shree Nila Kantheshwor Secondary School is committed to providing quality education and fostering academic excellence. Our dedicated team of educators works tirelessly to create an environment where every student can thrive and reach their full potential.</p>
+                    <p>We believe in holistic development, combining academic rigor with character building, leadership skills, and community service. Our school is a place where students discover their passions, develop critical thinking skills, and prepare for a bright future.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Students</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Teachers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">Success Rate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/2.jpg" alt="School Activities" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Academic Excellence</h3>
+                    <p>Comprehensive curriculum designed to prepare students for higher education and future careers.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Student Development</h3>
+                    <p>Holistic development programs focusing on leadership, communication, and life skills.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Technology Integration</h3>
+                    <p>Modern computer labs and digital learning tools to enhance educational experience.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Arts & Culture</h3>
+                    <p>Creative arts programs including music, dance, drama, and visual arts.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3>Sports & Athletics</h3>
+                    <p>Comprehensive sports programs promoting physical fitness and team spirit.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Health & Wellness</h3>
+                    <p>Health education and wellness programs for students' physical and mental well-being.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Proven Excellence</h3>
+                    <p>Consistently high academic performance and excellent board results.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Expert Faculty</h3>
+                    <p>Experienced and qualified teachers dedicated to student success.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Modern Infrastructure</h3>
+                    <p>State-of-the-art facilities including smart classrooms and laboratories.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Community Focus</h3>
+                    <p>Strong emphasis on community service and social responsibility.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section id="team" class="our-team">
+        <div class="container">
+            <h2 class="section-title">Our Team</h2>
+            <div class="team-slider">
+                <div class="team-slide active">
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Kusha Prasad Dahal</h3>
+                            <p>Head Master</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 2</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 3</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 4</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 5</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-slide">
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 6</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 7</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 8</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 9</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 10</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-slide">
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 11</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 12</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 13</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 14</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 15</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-slide">
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 16</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 17</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 18</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 19</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo"><i class="fas fa-user-circle"></i></div>
+                        <div class="team-info">
+                            <h3>Team Member 20</h3>
+                            <p>Teacher</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="team-slider-controls">
+                <button class="team-slider-btn team-prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="team-slider-dots">
+                    <span class="team-dot active" data-slide="0"></span>
+                    <span class="team-dot" data-slide="1"></span>
+                    <span class="team-dot" data-slide="2"></span>
+                    <span class="team-dot" data-slide="3"></span>
+                </div>
+                <button class="team-slider-btn team-next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>Shree Nila Kantheshwor Secondary School<br>
+                            Kathmandu, Nepal</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+977-1-4XXXXXX<br>
+                            +977-1-4XXXXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@nilakantheshworschool.edu.np<br>
+                            admission@nilakantheshworschool.edu.np</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Office Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 4:00 PM<br>
+                            Saturday: 9:00 AM - 1:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form class="contact-form-element">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>Shree Nila Kantheshwor Secondary School</h3>
+                    </div>
+                    <p>Empowering students with quality education and character development since 1995.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li>Academic Excellence</li>
+                        <li>Student Development</li>
+                        <li>Technology Integration</li>
+                        <li>Arts & Culture</li>
+                        <li>Sports & Athletics</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+                        <p><i class="fas fa-phone"></i> +977-1-4XXXXXX</p>
+                        <p><i class="fas fa-envelope"></i> info@nilakantheshworschool.edu.np</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shree Nila Kantheshwor Secondary School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          includedLanguages: 'en,ne',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+          autoDisplay: false
+        }, 'google_translate_element');
+      }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
